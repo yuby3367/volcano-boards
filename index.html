@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>볼케이노 쇼츠 원본·유사 영상 리서치 보드</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --surface-2: #1a2130;
+      --border: #263147;
+      --text: #eef2f8;
+      --muted: #9aa7bd;
+      --accent: #5b8cff;
+      --accent-hover: #7aa3ff;
+      --pink: #ff4d6d;
+      --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, #162038 0%, var(--bg) 50%);
+      color: var(--text);
+      font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+      padding: 36px 18px 64px;
+    }
+    .container { max-width: 1040px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, rgba(91,140,255,0.14), rgba(255,77,109,0.08));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 1.6rem; letter-spacing: -0.02em; }
+    .hero p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: rgba(91,140,255,0.18);
+      color: #93c5fd;
+      border: 1px solid rgba(91,140,255,0.35);
+    }
+    .card-tag.pink {
+      background: rgba(255,77,109,0.16);
+      color: #fda4af;
+      border-color: rgba(255,77,109,0.35);
+    }
+    .card h2 { margin: 0; font-size: 1.18rem; line-height: 1.35; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
+    .meta {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fff; flex: 1; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: #16a34a;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>볼케이노 쇼츠 원본 · 유사 영상 리서치 보드</h1>
+      <p>다른 PC·스마트폰에서도 바로 접속해 참고 영상과 원본 링크를 확인할 수 있는 웹 허브입니다.</p>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <span class="card-tag pink">K-POP 해외반응</span>
+        <h2>외국인 반응 한국노래 — 비슷한 영상 보드</h2>
+        <p>현장형 32개 · 아일릿(체포하겠어·Magnetic) 11개 · 감동형 26개 · 틱톡 해외 원본 17개 등 총 86개 레퍼런스를 한눈에 탐색합니다.</p>
+        <div class="meta">기준 영상: <code>k8IwxhnpXKg</code> (올댓뮤직 · 아일릿 체포하겠어 · 389만 뷰)</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="./kpop-reaction/">보드 열기</a>
+          <button class="btn btn-secondary copy-rel-btn" data-rel="kpop-reaction/">웹 주소 복사</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="card-tag">버스 손인사 · 팩트체크</span>
+        <h2>해외 화제 버스 손인사 — 원본 &amp; 유사 흐름 보드</h2>
+        <p>유튜브 쇼츠 기준 영상의 진짜 원본 3건(인스타·틱톡 정방향/원음)과 같은 감정선·구도의 해외 유사 흐름 원본 8선, 팩트체크를 정리했습니다.</p>
+        <div class="meta">기준 영상: <code>K51E5bHB-6I</code> (해외에서 화제라는 귀여운 한국인들 · 983만 뷰)</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="./bus-wave-K51E5bHB-6I/">보드 열기</a>
+          <button class="btn btn-secondary copy-rel-btn" data-rel="bus-wave-K51E5bHB-6I/">웹 주소 복사</button>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <div class="toast" id="toast">웹 주소가 복사되었습니다</div>
+
+  <script>
+    const toast = document.getElementById('toast');
+    let timer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove('show'), 1800);
+    }
+    document.querySelectorAll('.copy-rel-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const base = location.origin + location.pathname.replace(/index\.html$/, '');
+        const fullUrl = base.replace(/\/$/, '') + '/' + btn.dataset.rel;
+        try {
+          await navigator.clipboard.writeText(fullUrl);
+        } catch (e) {
+          const ta = document.createElement('textarea');
+          ta.value = fullUrl;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        showToast('주소 복사 완료: ' + fullUrl);
+      });
+    });
+  </script>
+</body>
+</html>
